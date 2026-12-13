@@ -2,7 +2,7 @@
 
 Responsive personal portfolio for IT 110 (Web Systems and Technologies), Caraga State University.
 
-- **Live site:** [_add your Vercel link here after deploying_](https://darwin-norberte-portfolio.vercel.app/)
+- **Live site:** (https://darwin-norberte-portfolio.vercel.app/)
 - **Sections:** Home, About, Skills, Projects, Resume, Contact
 
 ## Features
