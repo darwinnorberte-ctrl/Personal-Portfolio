@@ -34,6 +34,7 @@ nav{display:flex;gap:21px}nav a{text-decoration:none;color:var(--muted);font-siz
 .contact-form{display:flex;flex-direction:column;gap:12px}.contact-form input,.contact-form textarea{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:8px;font:inherit;outline:none;background:var(--bg)}.contact-form input:focus,.contact-form textarea:focus{border-color:var(--muted)}.form-message{font-size:.85rem}
 footer{text-align:center;padding:25px;background:var(--btn);color:var(--line);font-size:.85rem}.top-btn{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border:0;border-radius:50%;background:var(--btn);color:var(--btnText);font-size:1.2rem;cursor:pointer;display:none}.top-btn.show{display:block}
 
+.subhead{margin:48px 0 20px;font-size:1.2rem}.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;list-style:none}.cert-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.cert-card img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line);display:block}.cert-card h4{margin:12px 0 2px;font-size:1rem}.cert-card p{font-size:.85rem;color:var(--muted)}
 @media print{
     body{background:var(--card)}.navbar,.hero,.section-heading,.print-btn,.privacy-note,footer,.top-btn{display:none!important}
     #resume{display:block!important;padding:0}.resume-card{box-shadow:none;border:0;margin:0;max-width:none;padding:25px}.resume-header{text-align:center}
